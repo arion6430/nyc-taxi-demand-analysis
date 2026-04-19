@@ -1,0 +1,41 @@
+# Данные (слишком большие для GitHub)
+data/raw/
+data/processed/
+data/external/
+
+# Артефакты моделей (сохранённые веса, не исходный код)
+/models/
+mlruns/
+
+# Графики (генерируются из ноутбуков)
+reports/figures/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Прочее
+*.log
+*.tmp
